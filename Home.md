@@ -1,2 +1,4 @@
-Welcome to the Tong wiki!
-가나다라
+1. 회원가입 
+2. 견적받기 
+3. 등록 
+4. 입찰
